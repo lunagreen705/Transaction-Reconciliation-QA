@@ -1,0 +1,14 @@
+transaction_id,order_id,kind,amount
+T-001,O-001,payment,100.00
+T-002,O-002,payment,40.00
+T-003,O-002,payment,40.00
+T-004,O-004,payment,88.87
+T-005,O-005,payment,75.00
+T-006,O-005,refund,75.00
+T-007,O-006,payment,60.00
+T-008,O-007,payment,30.00
+T-009,O-007,refund,40.00
+T-010,O-008,payment,55.00
+T-011,O-008,refund,20.00
+T-012,O-008,refund,15.00
+T-013,O-999,payment,10.00

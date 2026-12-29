@@ -1,0 +1,9 @@
+order_id,amount,status
+O-001,100.00,paid
+O-002,40.00,paid
+O-003,25.00,paid
+O-004,88.88,paid
+O-005,75.00,refunded
+O-006,60.00,refunded
+O-007,30.00,paid
+O-008,55.00,refunded
