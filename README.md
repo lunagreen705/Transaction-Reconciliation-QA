@@ -26,7 +26,7 @@ macOS/Linux 命令：python3 app.py --db reconciliation.sqlite3 --port 8765。
     py -3 -m playwright install chromium
     py -3 tests/browser_smoke.py
 
-核心與 HTTP 測試僅需 Python 標準函式庫；瀏覽器測試才需要 Playwright/Chromium。GitHub Actions 定義 Windows/Linux 核心測試及 Linux Chromium 測試，尚未宣稱遠端 CI 已完成。
+核心與 HTTP 測試僅需 Python 標準函式庫；瀏覽器測試才需要 Playwright/Chromium。本機 7 項單元／HTTP 測試及 Chromium 真實上傳、SQL 一致性、篩選、CSV、重複匯入、390px 手機版皆通過。GitHub Actions 定義 Windows/Linux 核心測試及 Linux Chromium 測試，遠端結果以 Actions 為準。
 - [架構與規則](docs/architecture.md)
 - [QA 測試矩陣](docs/qa-matrix.md)
 - [面試操作](docs/interview.md)
